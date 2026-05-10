@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="game-panel" aria-labelledby="game-title">
+        <div class="scorebar" aria-label="Scoreboard">
+          <div class="score is-x">
+            <span class="score-label">X</span>
+            <strong id="xScore">0</strong>
+          </div>
+          <div class="score is-draw">
+            <span class="score-label">Draw</span>
+            <strong id="drawScore">0</strong>
+          </div>
+          <div class="score is-o">
+            <span class="score-label">O</span>
+            <strong id="oScore">0</strong>
+          </div>
+        </div>
+
+        <header class="game-header">
+          <p class="eyebrow">Interactive board</p>
+          <h1 id="game-title">Tic Tac Toe</h1>
+          <p id="status" class="status" aria-live="polite">Player X starts</p>
+        </header>
+
+        <div class="mode-switch" aria-label="Game mode">
+          <button class="mode-button is-active" id="twoPlayerMode" type="button" aria-pressed="true">
+            Two players
+          </button>
+          <button class="mode-button" id="aiMode" type="button" aria-pressed="false">
+            Vs AI
+          </button>
+        </div>
+
+        <div class="board-wrap" id="boardWrap">
+          <div class="board" id="board" role="grid" aria-label="Tic Tac Toe board">
+            <button class="cell" type="button" role="gridcell" aria-label="Empty cell"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Empty cell"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Empty cell"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Empty cell"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Empty cell"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Empty cell"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Empty cell"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Empty cell"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Empty cell"></button>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="restart" id="restart" type="button">Restart game</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
